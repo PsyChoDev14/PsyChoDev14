@@ -2,7 +2,7 @@
 
 <img src="assets/banner.png" width="100%" alt="Hey there, I'm PsyCho Dev. I build fast, native, privacy-first apps.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=2BC8FF&center=true&vCenter=true&width=900&height=50&lines=Desktop+apps+for+macOS%2C+Windows+%26+Linux;Android+apps+in+Kotlin;Rust+%E2%80%A2+Tauri+%E2%80%A2+React+%E2%80%A2+TypeScript;Privacy-first+tools+that+just+work+%F0%9F%92%99" alt="Desktop apps for macOS, Windows and Linux. Android apps in Kotlin. Privacy-first tools that just work.">
+<img src="assets/wave.svg" width="100%" alt="Animated sound wave">
 
 <a href="https://nexauracore.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20nexauracore.com-3d7bff?style=for-the-badge" alt="Website"></a>
 &nbsp;
